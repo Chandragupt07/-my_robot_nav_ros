@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
+
+# Large third-party model binary (download link in README.md)
+*.task
